@@ -8,5 +8,7 @@ Link Accelerometer is used for measuring the acceleration. Regarding measurement
  * Led light bulb
 
 ## PCB Board
-All the PCB design file, like Schematic, is at [[https://github.com/linkdynamic/link_accelerometer_pcb]]
+All the PCB design files are at [[https://github.com/linkdynamic/link_accelerometer_pcb]]
+ * Schematic
+ [[https://github.com/linkdynamic/link_accelerometer_pcb/info/Schematic.svg]]
 
